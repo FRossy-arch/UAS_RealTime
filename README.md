@@ -17,7 +17,7 @@ Sistem ini memantau kejadian gempa bumi secara berkala (*near real-time*) dari l
 
 ```text
 .
-├── Kode/
+├── SourceCode_PemantauanGempaRealTime_2763_2778_2804_2816/
 │   ├── app.py
 │   └── dashboard.py
 ├── Test/
