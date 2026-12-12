@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1764650000000,
+        "updated": 1764650100000,
+        "place": "Uji Tanpa ID",
+        "mag": 3.0,
+        "status": "automatic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.0, -7.0, 10.0]
+      }
+    },
+    {
+      "id": "TEST-VALID-1",
+      "type": "Feature",
+      "properties": {
+        "time": 1764650000000,
+        "updated": 1764650100000,
+        "place": "Uji Valid",
+        "mag": 3.5,
+        "status": "automatic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.0, -7.0, 10.0]
+      }
+    }
+  ]
+}

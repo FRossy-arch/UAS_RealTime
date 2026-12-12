@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "TEST-NO-UPD",
+      "type": "Feature",
+      "properties": {
+        "time": 1764650000000,
+        "updated": null,
+        "place": "Uji Tanpa Updated",
+        "mag": 3.0,
+        "status": "automatic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.0, -7.0, 10.0]
+      }
+    }
+  ]
+}
